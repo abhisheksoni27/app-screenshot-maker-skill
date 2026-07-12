@@ -1,6 +1,6 @@
-# 📸 AI Screenshot Maker Skill
+# 📸 App Store Screenshot Maker Skill
 
-Hey there! 👋 Welcome to the **Screenshot Maker** skill.
+Hey there! 👋 Welcome to the **App Store Screenshot Maker** skill.
 
 Ever built an awesome app but dreaded the process of making those beautiful, eye-catching App Store and Google Play screenshots? Me too. That's why this tool exists.
 
