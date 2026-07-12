@@ -1,52 +1,203 @@
-# 📸 App Store Screenshot Maker Skill
+# 📸 App Store Screenshot Maker
 
-Hey there! 👋 Welcome to the **App Store Screenshot Maker** skill.
-
-Ever built an awesome app but dreaded the process of making those beautiful, eye-catching App Store and Google Play screenshots? Me too. That's why this tool exists.
-
-This is a fully automated, research-backed skill designed for Claude/Antigravity that takes your raw screenshots and turns them into stunning, high-converting marketing assets.
-
-### How is this different from a normal template?
-**It doesn't use templates.** When you run this skill, Claude acts as a world-class front-end designer. It extracts your brand colors and then dynamically writes a **bespoke, completely custom React/HTML Studio application** tailored specifically to the vibe of your app. 
-
-It does this by:
-1. Scanning your raw screenshots to extract a matching brand color palette.
-2. Saving your images locally so it doesn't overload its memory context.
-3. Dynamically coding a mind-blowing, zero-dependency HTML canvas leveraging Tailwind CSS, React, and 3D CSS transforms.
-4. Automatically writing conversion-focused copy (captions) for your screens.
-5. Providing an export button that uses `html2canvas` to bundle your final assets into a `.zip` file.
-
-No complex setups, no sign-ups, and absolutely no boring templates. Just raw images in, beautiful mockups out!
+> Generate stunning **App Store** and **Google Play** screenshots from your raw app screenshots using AI.
+>
+> No templates. No Figma. No Photoshop. Just beautiful, high-converting marketing assets.
 
 ---
 
-## 🚀 How to use this with your AI (Example Prompts)
+## ✨ Features
 
-Once the skill is installed, simply point the agent to a folder of your raw app screenshots. Here are a few ways you can trigger it:
+✅ AI-generated layouts (every app gets a unique design)
 
-**Example 1: The Quick Start**
-> "Hey! Can you use the screenshot maker skill on the `test_screenshots` folder? The app is called 'FitTrack' and it's a minimal workout tracker."
+✅ Automatically extracts your brand colors
 
-**Example 2: Specific Marketing Focus & Vibe**
-> "I need to make App Store screenshots. My raw images are in `./my_app_screens/`. The app is a meditation guide called 'ZenFlow'. Please focus the captions on 'reducing anxiety' and 'improving sleep'. When you code the HTML UI, give it a floating, airy vibe with a lot of glassmorphism and smooth background gradients."
+✅ Conversion-focused marketing copy
 
-**Example 3: Radical Custom Styling**
-> "Run the screenshot-maker on `./assets/screenshots`. The app is 'CryptoTracker'. It's a finance app, so make the copy sound professional and trustworthy. I want the generated design to look like a 90s retro arcade! Go crazy with the CSS."
+✅ Beautiful gradients, glassmorphism & modern UI
+
+✅ React + Tailwind + HTML Canvas generation
+
+✅ One-click export to PNG
+
+✅ Zero manual design work
 
 ---
 
-## 🛠️ Behind the Scenes (For Developers)
+## Why this exists
 
-If you want to see how the data extraction works before Claude codes the HTML, you can run the extraction script manually:
+Every indie developer eventually reaches this point:
+
+> "The app is finished... now I have to spend hours making App Store screenshots."
+
+This skill automates that entire workflow.
+
+Instead of relying on static templates, the AI acts like an experienced product designer and marketing designer.
+
+It analyzes your screenshots, understands your app, generates compelling marketing copy, and creates a completely custom screenshot studio tailored specifically to your product.
+
+No two apps receive the same design.
+
+---
+
+# 🚀 Installation
+
+Install directly from GitHub:
 
 ```bash
-python3 scripts/prepare_assets.py <path_to_screenshots>
+npx skills add https://github.com/abhisheksoni27/app-screenshot-maker-skill
 ```
-
-This generates an `assets_data.js` file containing your extracted color palette and base64 encoded images, which Claude then hooks into its custom-generated HTML.
-
-*(Note: The old `build_studio.py` templating system has been completely deprecated in favor of true AI generative UI!)*
 
 ---
 
-*Built with ❤️ to make app marketing less painful and way more beautiful.*
+## Other compatible agents
+
+This skill follows the emerging Agent Skills format and can be adapted for compatible AI coding agents.
+
+---
+
+# ⚡ Quick Start
+
+Simply point your AI agent at a folder containing your screenshots.
+
+Example:
+
+> Use the App Store Screenshot Maker skill on `./screenshots`.
+>
+> The app is called **Trackly**.
+>
+> The target audience is busy professionals.
+>
+> Create premium App Store screenshots with a clean Apple-inspired design.
+
+That's it.
+
+---
+
+# 💡 Example Prompts
+
+### Minimal Fitness App
+
+> Use the App Store Screenshot Maker on `./screenshots`.
+>
+> The app is called FitTrack.
+>
+> Make the design minimal, energetic and modern.
+
+---
+
+### Meditation App
+
+> Run the screenshot maker on `./raw`.
+>
+> The app is ZenFlow.
+>
+> Focus the captions around reducing anxiety and improving sleep.
+>
+> Use soft gradients, glassmorphism and calming colors.
+
+---
+
+### Finance App
+
+> Use the screenshot maker on `./assets/screenshots`.
+>
+> The app is CryptoTracker.
+>
+> Create a premium fintech aesthetic with bold typography and trustworthy copy.
+
+---
+
+# 🎨 What makes this different?
+
+Most screenshot tools work like this:
+
+```
+Screenshot
+↓
+
+Choose template
+
+↓
+
+Replace text
+
+↓
+
+Done
+```
+
+This skill works like this:
+
+```
+Raw screenshots
+
+↓
+
+AI understands your app
+
+↓
+
+Extracts brand colors
+
+↓
+
+Writes marketing copy
+
+↓
+
+Designs an entirely new layout
+
+↓
+
+Generates a custom React studio
+
+↓
+
+Exports polished App Store assets
+```
+
+Every output is unique.
+
+No templates.
+
+No repeated layouts.
+
+---
+
+# ⚙️ How it works
+
+The workflow is fully automated.
+
+1. Analyze screenshots
+2. Extract the visual identity
+3. Save assets locally to reduce context usage
+4. Generate a custom React + Tailwind design studio
+5. Create high-converting App Store copy
+6. Export production-ready screenshots
+
+---
+
+# Requirements
+
+* Claude Code (recommended)
+* Node.js (for installation)
+* Python 3 (asset preparation)
+
+---
+
+# Contributing
+
+Issues, feature requests and pull requests are always welcome.
+
+If this skill saved you time, consider giving the repository a ⭐.
+
+---
+
+# License
+
+MIT
+
+---
+
+Built with ❤️ for indie developers, designers and builders who'd rather ship products than fight with screenshot templates.
